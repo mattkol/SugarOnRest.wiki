@@ -4,16 +4,16 @@ The module Pojo classes generator is implemented in the included [sugarcrm.pojog
 
 The following Java classes are generated:
 
+[Generated SugarCRM module Pojo classes](https://github.com/mattkol/SugarOnRest/tree/master/sugaronrest/src/main/java/com/sugaronrest/modules)
 ```java
-// Module classes:
 package com.sugaronrest.modules.*
 ```
+[Generated mapping class - maps SugarCRM table names to SugarCRM module names](https://github.com/mattkol/SugarOnRest/blob/master/sugaronrest/src/main/java/com/sugaronrest/utils/ModuleMapper.java)
 ```java
-// Mapping class
 package com.sugaronrest.utils (com.sugaronrest.utils.ModuleMapper);
 ```
+[Generated NameOf mapping class](https://github.com/mattkol/SugarOnRest/blob/master/sugaronrest/src/main/java/com/sugaronrest/NameOf.java)
 ```java
-// NameOf mapping class
 package com.sugaronrest (com.sugaronrest.NameOf);
 ```
 
