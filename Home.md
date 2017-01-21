@@ -1,5 +1,39 @@
-Welcome to the SugarOnRest wiki!
+SugarOnRest uses StringTemplate 4 template to generate Java SugarCRM/SuiteCRM module Pojo classes and uses those classes to run SugarCRM REST API requests via  [UniRest Java](https://github.com/Mashape/unirest-java).
 
-Coming soon!
+The module Pojo classes generator is implemented in the included [sugarcrm.pojogen](https://github.com/mattkol/SugarOnRest/tree/master/sugarcrm_pojogen) project. See sample implementation in the test folder on how the models are generated.
 
-Wiki will be similar to - [SugarRestSharp wiki](https://github.com/mattkol/SugarRestSharp/wiki)
+The following Java classes are generated:
+
+```java
+// Module classes:
+package com.sugaronrest.modules.*
+```
+```java
+// Mapping class
+package com.sugaronrest.utils (com.sugaronrest.utils.ModuleMapper);
+```
+```java
+// NameOf mapping class
+package com.sugaronrest (com.sugaronrest.NameOf);
+```
+
+* [Request](Request)
+* [Request Types](Request Types)
+* [Request Options](Request Options)
+* [Response](Response)
+* [Read Module By Id](Read Module By Id)
+* [Read Module Collection By Page](Read Module Collection By Page)
+* [Read Module Collection](Read Module Collection)
+* [Create Module](Create Module)
+* [Create Module Collection](Create Module Collection)
+* [Update Module](Update Module)
+* [Update Module Collection](Update Module Collection)
+* [Delete Module](Delete Module)
+* [Linked Modules 1](Linked Modules 1)
+* [Linked Modules 2](Linked Modules 2)
+* [Linked Modules 3](Linked Modules 3)
+* [Query Options 1](Query Options 1)
+* [Query Options 2](Query Options 2)
+* [Query Options 3](Query Options 3)
+
+
