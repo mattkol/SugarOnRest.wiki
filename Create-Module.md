@@ -47,7 +47,7 @@ String createdBugId = (String) response.getData();
 
 ### Response (getJData())
 ```json
-2e1cbd26-a8ed-755b-23f1-5883cc4de3ae
+"2e1cbd26-a8ed-755b-23f1-5883cc4de3ae"
 ```
 
 ### Response (getJsonRawRequest())
