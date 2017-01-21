@@ -1,4 +1,4 @@
-SugarOnRest uses StringTemplate 4 template to generate Java SugarCRM/SuiteCRM module Pojo classes and uses those classes to run SugarCRM REST API requests via  [UniRest Java](https://github.com/Mashape/unirest-java).
+SugarOnRest uses [StringTemplate 4 template](https://github.com/antlr/stringtemplate4) to generate Java SugarCRM/SuiteCRM module Pojo classes and uses those classes to run SugarCRM REST API requests via  [UniRest Java](https://github.com/Mashape/unirest-java).
 
 The module Pojo classes generator is implemented in the included [sugarcrm.pojogen](https://github.com/mattkol/SugarOnRest/tree/master/sugarcrm_pojogen) project. See sample implementation in the test folder on how the models are generated.
 
