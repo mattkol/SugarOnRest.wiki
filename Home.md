@@ -17,10 +17,10 @@ package com.sugaronrest.utils (com.sugaronrest.utils.ModuleMapper);
 package com.sugaronrest (com.sugaronrest.NameOf);
 ```
 
-* [Request](Request)
-* [Request Types](Request Types)
-* [Request Options](Request Options)
-* [Response](Response)
+* [Request](https://github.com/mattkol/SugarRestSharp/wiki/Request)
+* [Request Types](https://github.com/mattkol/SugarRestSharp/wiki/Request%20Types)
+* [Request Options](https://github.com/mattkol/SugarRestSharp/wiki/Request%20Options)
+* [Response](https://github.com/mattkol/SugarRestSharp/wiki/Response)
 * [Read Module By Id](Read Module By Id)
 * [Read Module Collection By Page](Read Module Collection By Page)
 * [Read Module Collection](Read Module Collection)
