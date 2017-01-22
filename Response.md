@@ -28,9 +28,9 @@ SugarOnRest request - SugarRestResponse [class](https://github.com/mattkol/Sugar
 | Delete        |    Module id     | Module entity identifier in string. |
 | LinkedReadById       |  Entity data     | Module entity data (e.g [CustomAccount] object). |
 | LinkedBulkRead       |  Entity collection data | Module entity collection data (e.g List<[CustomAccount]> objects).  |
-| LinkedBulkRead       |  Entity collection data | Module entity collection data (e.g List<[CustomAccount]> objects).  |
+| AllModulesRead       |  Entity collection data | List of module names.  |
 
-[Unirest Java]
+[Unirest Java]:
 https://github.com/Mashape/unirest-java
 
 [Accounts]: https://github.com/mattkol/SugarOnRest/blob/master/sugaronrest/src/main/java/com/sugaronrest/modules/Accounts.java
