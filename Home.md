@@ -21,6 +21,7 @@ package com.sugaronrest (com.sugaronrest.NameOf);
 * [Request Types](Request Types)
 * [Request Options](Request Options)
 * [Response](Response)
+* [Error Response](Error Response)
 * [Read Module By Id](Read Module By Id)
 * [Read Module Collection By Page](Read Module Collection By Page)
 * [Read Module Collection](Read Module Collection)
