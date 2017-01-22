@@ -2,7 +2,7 @@ SugarOnRest request - SugarRestResponse [class](https://github.com/mattkol/Sugar
 
 | Field | Description | Comment |
 | :---         |     :---      | :--- |
-| data   | Formatted data returned by [Unirest Java]     | See more info below.    |
+| data   | Formatted Pojo data returned by [Unirest Java]     | See more info below.    |
 | jdata   | Formatted json data returned by [Unirest Java]     | This is same as "Data" but in json. It also has only values for selected fields if set in [Options](Request Options). |
 | jsonRawRequest   | Raw json request as is sent to [Unirest Java]     | This can be useful for diagnostic purposes.   |
 | jsonRawResponse   | Raw json response as is returned from [Unirest Java]     | This can be useful for diagnostic purposes and alternative deserialization.   |
