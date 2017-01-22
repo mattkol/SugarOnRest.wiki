@@ -17,6 +17,6 @@ SugarRestSharp request - SugarRestRequest Options QueryPredicate [class](https:/
 | :---         |     :---      | :--- |
 | propertyName        |   C# module property name or json module property name.     | E.g nameof(Account.Name) or "name". |
 | operator        |   The query operator.     | This is if of type [QueryOperator](https://github.com/mattkol/SugarOnRest/blob/master/sugaronrest/src/main/java/com/sugaronrest/QueryOperator.java). |
-| value        |   The value.     | This is of object type.|
+| objValue        |   The value.     | This is of object type.|
 | fromValue        |   The from value.     | This is of object type. Required for a "between" query operator.|
 | toValue        |   The to value.      | This is of object type. Required for a "between" query operator.|
