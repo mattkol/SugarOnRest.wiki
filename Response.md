@@ -1,4 +1,4 @@
-SugarOnRest request - SugarRestResponse [class](https://github.com/mattkol/SugarOnRest/edit/master/sugaronrest/src/main/java/com/sugaronrest/SugarRestResponse.java) has the following properties:
+SugarOnRest response - SugarRestResponse [class](https://github.com/mattkol/SugarOnRest/edit/master/sugaronrest/src/main/java/com/sugaronrest/SugarRestResponse.java) has the following properties:
 
 | Field | Description | Comment |
 | :---         |     :---      | :--- |
@@ -7,7 +7,7 @@ SugarOnRest request - SugarRestResponse [class](https://github.com/mattkol/Sugar
 | jsonRawRequest   | Raw json request as is sent to [Unirest Java]     | This can be useful for diagnostic purposes.   |
 | jsonRawResponse   | Raw json response as is returned from [Unirest Java]     | This can be useful for diagnostic purposes and alternative deserialization.   |
 | statusCode   | Http status code returned by [Unirest Java] or exception returned.     | Ok (200) is only valid status code.    |
-| error   | Formatted error returned from [Unirest Java] or error in internal processing.     | The error model is of type [ErrorResponse](https://github.com/mattkol/SugarOnRest/blob/master/sugaronrest/src/main/java/com/sugaronrest/ErrorResponse.java).   |
+| error   | Formatted error returned from [Unirest Java] or error in internal processing.     | The error model is of type [ErrorResponse](Error Response).   |
 
 <pre>
 
