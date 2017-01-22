@@ -17,7 +17,7 @@ package com.sugaronrest.utils (com.sugaronrest.utils.ModuleMapper);
 package com.sugaronrest (com.sugaronrest.NameOf);
 ```
 
-* [Request](https://github.com/mattkol/SugarRestSharp/wiki/Request)
+* [Request](Request)
 * [Request Types](https://github.com/mattkol/SugarRestSharp/wiki/Request%20Types)
 * [Request Options](https://github.com/mattkol/SugarRestSharp/wiki/Request%20Options)
 * [Response](https://github.com/mattkol/SugarRestSharp/wiki/Response)
